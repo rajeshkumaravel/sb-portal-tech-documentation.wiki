@@ -1,0 +1,1 @@
+compodoc -p tsconfig.doc.json -n 'Sunbird Portal Documentation' --customLogo ./src/assets/images/sunbird_logo.png --customFavicon ./src/assets/images/favicon.ico  --disableCoverage --hideGenerator -d /Users/rajesh/Workspace/projects/ekstep/sb-portal-tech-documentation
